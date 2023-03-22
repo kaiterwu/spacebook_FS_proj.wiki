@@ -1,6 +1,6 @@
 Welcome to the spacebook_FS_proj wiki!
 
-#SpaceBook Proposal 
+# SpaceBook Proposal 
 
 +[MVP-list](mvp-list)
 +[Schema](schema)
