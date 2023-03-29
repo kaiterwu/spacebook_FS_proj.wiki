@@ -5,6 +5,6 @@ Welcome to the spacebook_FS_proj wiki!
 + [Features](Features)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Components and Frontend routes](front-end routes)
-+ [Backend Routes](Backend Rotes)
++ [Components and Frontend routes](Frontend-Routes)
++ [Backend Routes](Backend-Routes)
 + [Wireframes](wireframes)
