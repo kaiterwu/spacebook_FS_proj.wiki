@@ -1,14 +1,14 @@
-```js
+```javascript
 {
     entities:{
         users:{
             1:{
                 id:1,
-                email: "dummyuser@email.com"
-                firstName: 'Dummy'
-                lastName: 'User'
-                aboutMe: 'Nothing'
-                birthday: '1999-01-01'
+                email: "dummyuser@email.com",
+                firstName: 'Dummy',
+                lastName: 'User',
+                aboutMe: 'Nothing',
+                birthday: '1999-01-01',
                 gender: 'male'
 
             }
@@ -16,17 +16,17 @@
 
         posts:{
             1:{
-                id:1
+                id:1,
                 userId: 1,
                 content: 'This is my first test post'
             },
             2:{
-                id:2
+                id:2,
                 userId:1,
                 content: 'This is my second test post!'
             },
             3:{
-                id:3
+                id:3,
                 userId:4,
                 content: "This is another user's post!"
             }
@@ -55,12 +55,12 @@
         likes:{
             1:{
                 id:1,
-                userId:1
+                userId:1,
                 postId:3
             },
             2:{
                 id:2,
-                userId:2
+                userId:2,
                 postId:3
             }
         }
@@ -68,14 +68,14 @@
         comments:{
             1:{
                 id:1,
-                userId:1
-                postId:3
+                userId:1,
+                postId:3,
                 body: "This is a comment."
             }
             2:{
                 id:2,
-                userId:2
-                postId:3
+                userId:2,
+                postId:3,
                 body: "This is a great comment."
             }
         }
@@ -87,7 +87,7 @@
     }
 
     errors:{
-        createUserError: ['That email was already taken']
+        createUserError: ['That email was already taken'],
         loginError:['Invalid combination of email and password ']
     }
 
