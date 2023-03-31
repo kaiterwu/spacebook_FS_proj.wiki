@@ -4,7 +4,7 @@
 
 | **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
-| `id`              | integer       | not null, primary key     |
+| `id`              | bigInt        | not null, primary key     |
 | `email`           | string        | not null, indexed, unique |
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
@@ -27,8 +27,8 @@
 
 | **column name** | **data type** | **details**          |
 |-----------------|---------------|----------------------|
-| `id`            | integer       | not null,primary key |
-| `user_id`       | integer       | not null,indexed     |
+| `id`            | bigInt        | not null,primary key |
+| `user_id`       | bigInt        | not null,indexed     |
 | `body`          | text          | not null             |
 | `created_at`    | datetime      | not null             |
 | `updated_at`    | datetime      | not null             |
@@ -43,8 +43,8 @@
 
 | **column name** | **data type** | **details**          |
 |-----------------|---------------|----------------------|
-| `id`            | integer       | not null,primary key |
-| `user_id`       | integer       | not null,indexed     |
+| `id`            | bigInt        | not null,primary key |
+| `user_id`       | bigInt        | not null,indexed     |
 | `friend_id`     | integer       | not null,indexed     |
 | `created_at`    | datetime      | not null             |
 | `updated_at`    | datetime      | not null             |
@@ -60,9 +60,9 @@
 
 | **column name** | **data type** | **details**            |
 |-----------------|---------------|------------------------|
-| `id`            | integer       | not null,primary key   |
-| `user_id`       | integer       | not null,unique,indexed|
-| `post_id`       | integer       | not null,indexed       |
+| `id`            | bigInt        | not null,primary key   |
+| `user_id`       | bigInt        | not null,unique,indexed|
+| `post_id`       | bigInt        | not null,indexed       |
 | `created_at`    | datetime      | not null               |
 | `updated_at`    | datetime      | not null               |
 
@@ -77,9 +77,9 @@
 
 | **column name** | **data type** | **details**          |
 |-----------------|---------------|----------------------|
-| `id`            | integer       | not null,primary key |
-| `user_id`       | integer       | not null,indexed     |
-| `post_id`       | integer       | not null,indexed     |
+| `id`            | bigInt        | not null,primary key |
+| `user_id`       | bigInt        | not null,indexed     |
+| `post_id`       | bigInt        | not null,indexed     |
 | `body`          | text          | not null             |
 | `created_at`    | datetime      | not null             |
 | `updated_at`    | datetime      | not null             |
