@@ -36,7 +36,7 @@
 + `user_id` is a foreign key
 + indexed at `user_id`
 + `belongs_to user`
-+ `has_many likes`
++ `has_many likes as: :likeable
 + `has_many comments`
 
 ## friends
@@ -62,7 +62,7 @@
 |-----------------|---------------|------------------------|
 | `id`            | bigInt        | not null,primary key   |
 | `user_id`       | bigInt        | not null,unique,indexed|
-| `post_id`       | bigInt        | not null,indexed       |
+| `likeable_id`   | bigInt        | not null,indexed       |
 | `created_at`    | datetime      | not null               |
 | `updated_at`    | datetime      | not null               |
 
@@ -71,7 +71,7 @@
 +  indexed at `user_id`
 + indexed at `post_id`
 + `belongs_to user`
-+ `belongs_to post` 
++ `belongs_to likeable(comment and/or post), polymorphic:true` 
 
 ## comments 
 
@@ -86,6 +86,7 @@
 
 + `user_id` is a foreign key
 + `post_id` is a foreign key 
++ has many likes as: :likeable
 + indexed at `user_id`
 + indexed at `post_id`
 + belongs_to user 
