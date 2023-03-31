@@ -12,7 +12,6 @@
 
 `posts`
 + `GET /api/posts/` get all posts
-+ `GET /api/posts/:id` get a specific post
 + `POST /api/posts/` create a post
 + `PATCH /api/posts/:id` update a post
 + `DELETE /api/posts/:id` remove a post
