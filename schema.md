@@ -36,7 +36,7 @@
 + `user_id` is a foreign key
 + indexed at `user_id`
 + `belongs_to user`
-+ `has_many likes as: :likeable
++ `has_many likes as: :likeable`
 + `has_many comments`
 
 ## friends
@@ -53,8 +53,8 @@
 + `friend_id` is a foreign key 
 + indexed at `user_id`
 + indexed at `friend_id`
-+ indexed on [user_id,friend_id], unique: true 
-+ belongs_to user 
++ indexed on `[user_id,friend_id], unique: true`
++ `belongs_to user`
 
 ## likes 
 
@@ -86,9 +86,9 @@
 
 + `user_id` is a foreign key
 + `post_id` is a foreign key 
-+ has many likes as: :likeable
++ `has many likes as: :likeable`
 + indexed at `user_id`
 + indexed at `post_id`
-+ belongs_to user 
-+ belongs_to post 
++ `belongs_to user` 
++ `belongs_to post` 
 
