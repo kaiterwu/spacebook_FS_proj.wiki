@@ -67,7 +67,6 @@
 | `updated_at`    | datetime      | not null               |
 
 + `user_id` is a foreign key
-+ `post_id` is a foreign key
 +  indexed at `user_id`
 + indexed at `post_id`
 + `belongs_to user`
